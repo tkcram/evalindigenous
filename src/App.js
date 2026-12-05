@@ -56,6 +56,10 @@ function App() {
             {e.website && <dt>Website: </dt>}
             {e.website && e.website.split(', ').map((f) => (
               <dd key={f}><a href={f} target='_blank' rel="noreferrer">{f}</a></dd>))}
+
+            {e.linkedin && <dt>LinkedIn: </dt>}
+            {e.linkedin && e.linkedin.split(', ').map((f) => (
+              <dd key={f}><a href={f} target='_blank' rel="noreferrer">{f}</a></dd>))}
           </dl>
         </section>
       ))}
